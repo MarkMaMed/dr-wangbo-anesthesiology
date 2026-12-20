@@ -733,10 +733,106 @@ body {
   border-bottom: 1px solid var(--border);
 }
 .exchange-map { width: 100%; height: auto; display: block; }
-.graticule line { stroke: var(--map-grid); stroke-width: 1; }
-.continents path { fill: var(--map-land); stroke: var(--border); stroke-width: 0.9; }
+.ocean-bg {
+  fill: url(#oceanGradLight);
+  transition: fill 0.35s ease;
+}
+[data-theme="dark"] .ocean-bg { fill: #0F1724; }
+.ocean-border {
+  fill: none;
+  stroke: rgba(17, 24, 39, 0.16);
+  stroke-width: 1.1;
+}
+[data-theme="dark"] .ocean-border { stroke: rgba(243, 239, 230, 0.18); }
+.grat-line {
+  fill: none;
+  stroke: rgba(30, 64, 102, 0.08);
+  stroke-width: 0.7;
+}
+.grat-special {
+  fill: none;
+  stroke: rgba(181, 148, 91, 0.24);
+  stroke-width: 0.8;
+  stroke-dasharray: 4 4;
+}
+[data-theme="dark"] .grat-line { stroke: rgba(148, 163, 184, 0.09); }
+[data-theme="dark"] .grat-special { stroke: rgba(212, 180, 122, 0.22); }
+
+.country-base {
+  fill: #E6DFCE;
+  stroke: #BFB6A2;
+  stroke-width: 0.45;
+  stroke-linejoin: round;
+  transition: fill 0.25s ease;
+}
+[data-theme="dark"] .country-base {
+  fill: #1E293B;
+  stroke: #334155;
+}
+.country-china {
+  fill: rgba(140, 21, 21, 0.22);
+  stroke: #8C1515;
+  stroke-width: 0.95;
+  stroke-linejoin: round;
+  transition: fill 0.25s ease;
+}
+.country-group:hover .country-china { fill: rgba(140, 21, 21, 0.36); }
+[data-theme="dark"] .country-china {
+  fill: rgba(209, 77, 77, 0.30);
+  stroke: #E06C6C;
+}
+.country-usa {
+  fill: rgba(30, 96, 145, 0.22);
+  stroke: #1E6091;
+  stroke-width: 0.95;
+  stroke-linejoin: round;
+  transition: fill 0.25s ease;
+}
+.country-group:hover .country-usa { fill: rgba(30, 96, 145, 0.36); }
+[data-theme="dark"] .country-usa {
+  fill: rgba(91, 164, 207, 0.28);
+  stroke: #7BC0E6;
+}
+.geo-water-lbl {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  fill: rgba(30, 64, 102, 0.30);
+  font-weight: 500;
+}
+.geo-sub-lbl {
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  fill: rgba(30, 64, 102, 0.36);
+  font-style: italic;
+}
+.geo-country-lbl {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  pointer-events: none;
+}
+.geo-country-lbl.chn { fill: rgba(140, 21, 21, 0.58); }
+.geo-country-lbl.usa { fill: rgba(30, 96, 145, 0.58); }
+[data-theme="dark"] .geo-water-lbl { fill: rgba(148, 163, 184, 0.28); }
+[data-theme="dark"] .geo-sub-lbl { fill: rgba(148, 163, 184, 0.34); }
+[data-theme="dark"] .geo-country-lbl.chn { fill: rgba(242, 160, 160, 0.65); }
+[data-theme="dark"] .geo-country-lbl.usa { fill: rgba(147, 205, 240, 0.65); }
+
+.node-label-bg {
+  fill: rgba(255, 255, 255, 0.92);
+  stroke: rgba(17, 24, 39, 0.12);
+  stroke-width: 0.8;
+}
+[data-theme="dark"] .node-label-bg {
+  fill: rgba(12, 16, 23, 0.90);
+  stroke: rgba(243, 239, 230, 0.18);
+}
+
 .arc-animated {
-  stroke-dasharray: 12 8;
+  stroke-dasharray: 10 6;
   animation: dashFlow 18s linear infinite;
 }
 @keyframes dashFlow {
@@ -745,11 +841,11 @@ body {
 .map-pill-bg {
   fill: var(--bg-elev);
   stroke: var(--gold);
-  stroke-width: 1;
+  stroke-width: 1.2;
 }
 .map-pill-text {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.8px;
   fill: var(--ink);
   font-weight: 600;
   letter-spacing: 0.08em;
