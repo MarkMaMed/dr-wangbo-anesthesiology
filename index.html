@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王博 | 北京大学医学部博士在读 · 北京大学国际医院麻醉科主治医师</title>
+  <meta name="description" content="王博（Bo Wang），医学硕士，北京大学医学部博士在读，北京大学国际医院麻醉科主治医师，经营助理，本科教学秘书，美国圣路易斯华盛顿大学巴恩斯-犹太医院访问学者。" />
+  <link rel="icon" href="assets/dr_wangbo_avatar.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@500;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Dr. Bo Wang Home">
+        <span class="brand-monogram">WB</span>
+        <span class="brand-meta">
+          <strong data-zh="王博" data-en="Bo Wang, M.D.">王博</strong>
+          <small data-zh="PKUHSC · Anesthesiology" data-en="PKUHSC · Anesthesiology">PKUHSC · Anesthesiology</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#profile" data-zh="个人简介" data-en="Profile">个人简介</a>
+        <a href="#clinical" data-zh="临床与教学" data-en="Clinical & Teaching">临床与教学</a>
+        <a href="#global" data-zh="国际访学" data-en="Global Exchange">国际访学</a>
+        <a href="#honors" data-zh="任职与荣誉" data-en="Appointments">任职与荣誉</a>
+        <a href="#research" data-zh="数据科学研究" data-en="Research">数据科学研究</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-pill" id="langToggle" type="button" aria-label="Switch language">
+          <span class="pill-active">中</span><span class="pill-sep">/</span><span>EN</span>
+        </button>
+        <button class="icon-pill theme-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="切换昼夜模式">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
+        </button>
+        <a class="cta-mini" href="https://markmamed.github.io/periop-icu-predictor/" target="_blank" rel="noopener" data-zh="研究平台 ↗" data-en="PeriOP-ICU ↗">研究平台 ↗</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#profile" data-zh="个人简介" data-en="Profile">个人简介</a>
+    <a href="#clinical" data-zh="临床与教学" data-en="Clinical & Teaching">临床与教学</a>
+    <a href="#global" data-zh="国际访学" data-en="Global Exchange">国际访学</a>
+    <a href="#honors" data-zh="任职与荣誉" data-en="Appointments">任职与荣誉</a>
+    <a href="#research" data-zh="数据科学研究" data-en="Research">数据科学研究</a>
+    <a href="https://markmamed.github.io/periop-icu-predictor/" target="_blank" rel="noopener" data-zh="PeriOP-ICU 预测平台 ↗" data-en="PeriOP-ICU Platform ↗">PeriOP-ICU 预测平台 ↗</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section with subtle Live Sinus-Rhythm ECG Canvas -->
+    <section class="hero" id="profile">
+      <canvas id="ecgCanvas" class="ecg-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="eyebrow-mono">ANESTHESIOLOGY · PERIOPERATIVE MEDICINE · HEALTH DATA SCIENCE</span>
+          </div>
+
+          <div class="hero-name-lockup reveal delay-1">
+            <h1 class="display-name">
+              <span data-zh="王 博" data-en="Bo Wang">王 博</span>
+            </h1>
+            <p class="roman-sub" data-zh="BO WANG · 医学硕士 · 北京大学医学部博士在读" data-en="M.Med. · Ph.D. Candidate, Peking University Health Science Center">
+              BO WANG · 医学硕士 · 北京大学医学部博士在读
+            </p>
+          </div>
+
+          <div class="title-stack reveal delay-2">
+            <div class="title-item">
+              <span class="title-rule"></span>
+              <span data-zh="北京大学国际医院麻醉科 主治医师" data-en="Attending Physician, Dept. of Anesthesiology, Peking University International Hospital">北京大学国际医院麻醉科 主治医师</span>
+            </div>
+            <div class="title-item">
+              <span class="title-rule"></span>
+              <span data-zh="经营助理 · 北京大学医学部本科教学秘书" data-en="Operations Assistant · Undergraduate Teaching Secretary, PKUHSC">经营助理 · 北京大学医学部本科教学秘书</span>
+            </div>
+            <div class="title-item">
+              <span class="title-rule"></span>
+              <span data-zh="美国圣路易斯华盛顿大学巴恩斯-犹太医院 访问学者" data-en="Visiting Scholar, Barnes-Jewish Hospital, Washington University in St. Louis">美国圣路易斯华盛顿大学巴恩斯-犹太医院 访问学者</span>
+            </div>
+          </div>
+
+          <p class="hero-lead reveal delay-3"
+             data-zh="长期致力于各类外科手术临床麻醉与围手术期综合管理，重点承担心脏麻醉及疑难重症手术麻醉管理工作。融合临床麻醉实践、医学教育管理与健康医疗大数据研究，探索循证与数据驱动的围手术期精准风险评估。"
+             data-en="Dedicated to clinical anesthesia and comprehensive perioperative management across complex surgical procedures, with core capability in cardiac anesthesia and high-acuity critical cases. Integrating clinical care, academic teaching administration, and health data science toward evidence-based perioperative risk stratification.">
+            长期致力于各类外科手术临床麻醉与围手术期综合管理，重点承担心脏麻醉及疑难重症手术麻醉管理工作。融合临床麻醉实践、医学教育管理与健康医疗大数据研究，探索循证与数据驱动的围手术期精准风险评估。
+          </p>
+
+          <div class="hero-badges reveal delay-3">
+            <span class="badge-gold" data-zh="北大医疗集团首届“启航之星”" data-en="PKU Healthcare 'Rising Star' Fellow">北大医疗集团首届“启航之星”</span>
+            <span class="badge-outline" data-zh="北京人体损伤修复研究会专委会委员" data-en="Committee Member, Beijing Society of Injury Repair">北京人体损伤修复研究会专委会委员</span>
+          </div>
+
+          <div class="hero-actions reveal delay-4">
+            <a href="https://markmamed.github.io/periop-icu-predictor/" target="_blank" rel="noopener" class="btn-primary">
+              <span data-zh="探索 PeriOP-ICU 研究平台" data-en="Launch PeriOP-ICU Platform">探索 PeriOP-ICU 研究平台</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="#honors" class="btn-ghost" data-zh="查看任职与履历" data-en="View Credentials">查看任职与履历</a>
+          </div>
+
+          <div class="telemetry-strip reveal delay-4" aria-label="Academic coordinates">
+            <div>
+              <span class="tele-label" data-zh="坐标 · 北京" data-en="BEIJING">坐标 · 北京</span>
+              <span class="tele-val">39.90°N, 116.40°E</span>
+            </div>
+            <div class="tele-sep"></div>
+            <div>
+              <span class="tele-label" data-zh="访学 · 圣路易斯" data-en="ST. LOUIS">访学 · 圣路易斯</span>
+              <span class="tele-val">38.63°N, 90.26°W</span>
+            </div>
+            <div class="tele-sep"></div>
+            <div>
+              <span class="tele-label" data-zh="心律示意" data-en="NSR TELEMETRY">心律示意</span>
+              <span class="tele-val live-hr">68 BPM · NSR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial 4:5 Portrait Frame with subtle 3D Tilt -->
+        <div class="hero-portrait-wrap reveal delay-2">
+          <div class="portrait-card" id="portraitCard">
+            <div class="portrait-frame-bg" aria-hidden="true"></div>
+            <div class="portrait-mat">
+              <img src="assets/dr_wangbo_portrait.jpg" alt="王博医生标准学术肖像" class="portrait-img" loading="eager" />
+            </div>
+            <div class="portrait-caption">
+              <div class="cap-left">
+                <span class="cap-kicker">PKU INTERNATIONAL HOSPITAL</span>
+                <strong data-zh="麻醉科手术部 · 主治医师" data-en="Dept. of Anesthesiology · Attending">麻醉科手术部 · 主治医师</strong>
+              </div>
+              <div class="cap-seal" aria-hidden="true">博</div>
+            </div>
+            <div class="floating-note note-top">
+              <span class="note-dot"></span>
+              <span data-zh="北京大学医学部 · 博士在读" data-en="PKUHSC · Ph.D. Candidate">北京大学医学部 · 博士在读</span>
+            </div>
+            <div class="floating-note note-bottom">
+              <span class="note-mono">WASHU · BJH</span>
+              <span data-zh="访问学者" data-en="Visiting Scholar">访问学者</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Manifesto Divider -->
+    <section class="manifesto-band">
+      <div class="container manifesto-inner reveal">
+        <span class="manifesto-quote-mark" aria-hidden="true">“</span>
+        <blockquote
+          data-zh="以平稳守护生命，以数据洞察风险，以教学传承初心。"
+          data-en="Guarding life through hemodynamic steadiness, illuminating risk through data science, and carrying the mission forward through clinical teaching.">
+          以平稳守护生命，以数据洞察风险，以教学传承初心。
+        </blockquote>
+        <span class="manifesto-sub" data-zh="临床麻醉 × 围术期管理 × 医学教育 × 健康医疗大数据" data-en="Anesthesiology · Perioperative Care · Medical Education · Health Data Science">
+          临床麻醉 × 围术期管理 × 医学教育 × 健康医疗大数据
+        </span>
+      </div>
+    </section>
+
+    <!-- Clinical Pillars & Teaching Bento Grid -->
+    <section class="section" id="clinical">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">01 / CLINICAL & ACADEMIC PILLARS</span>
+            <h2 data-zh="临床实践、教学管理与专业担当" data-en="Clinical Practice, Teaching & Academic Service">临床实践、教学管理与专业担当</h2>
+          </div>
+          <p class="section-desc"
+             data-zh="基于北京大学国际医院麻醉科手术部临床平台与北京大学医学部医学教育体系，聚焦四大核心职责与专业方向。"
+             data-en="Grounded in Peking University International Hospital's Department of Anesthesiology and PKUHSC medical education, spanning four core pillars.">
+            基于北京大学国际医院麻醉科手术部临床平台与北京大学医学部医学教育体系，聚焦四大核心职责与专业方向。
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-top">
+              <span class="bento-num">01</span>
+              <span class="bento-tag" data-zh="核心临床能力" data-en="Core Specialty">核心临床能力</span>
+            </div>
+            <h3 data-zh="心脏麻醉与疑难重症手术麻醉管理" data-en="Cardiac Anesthesia & High-Acuity Surgical Care">心脏麻醉与疑难重症手术麻醉管理</h3>
+            <p data-zh="毕业后持续深耕各类外科手术临床麻醉一线，擅长复杂手术的麻醉实施与围手术期综合管理，具备独立承担心脏麻醉及疑难重症患者围术期生命支持与器官功能保护的能力。"
+               data-en="Extensive frontline experience across diverse surgical specialties, specializing in comprehensive perioperative management and equipped for cardiac anesthesia and high-acuity, complex critical procedures.">
+              毕业后持续深耕各类外科手术临床麻醉一线，擅长复杂手术的麻醉实施与围手术期综合管理，具备独立承担心脏麻醉及疑难重症患者围术期生命支持与器官功能保护的能力。
+            </p>
+            <div class="bento-tags">
+              <span data-zh="心脏麻醉" data-en="Cardiac Anesthesia">心脏麻醉</span>
+              <span data-zh="疑难重症管理" data-en="High-Acuity Cases">疑难重症管理</span>
+              <span data-zh="围术期综合评估" data-en="Perioperative Optimization">围术期综合评估</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal delay-1">
+            <div class="bento-top">
+              <span class="bento-num">02</span>
+              <span class="bento-tag" data-zh="医学教育与运营" data-en="Education & Ops">医学教育与运营</span>
+            </div>
+            <h3 data-zh="本科教学秘书与科室经营助理" data-en="Teaching Secretary & Operations Assistant">本科教学秘书与科室经营助理</h3>
+            <p data-zh="担任北京大学医学部本科教学秘书及医院经营助理，协同推进临床本科教学组织、住培规范衔接与科室精细化运行管理。"
+               data-en="Serving as Undergraduate Teaching Secretary for PKUHSC and Departmental Operations Assistant, advancing clinical curriculum coordination and streamlined perioperative workflows.">
+              担任北京大学医学部本科教学秘书及医院经营助理，协同推进临床本科教学组织、住培规范衔接与科室精细化运行管理。
+            </p>
+          </article>
+
+          <article class="bento-card reveal delay-2">
+            <div class="bento-top">
+              <span class="bento-num">03</span>
+              <span class="bento-tag" data-zh="人才计划" data-en="Leadership">人才计划</span>
+            </div>
+            <h3 data-zh="北大医疗集团首届“启航之星”" data-en="PKU Healthcare 'Rising Star' Fellow">北大医疗集团首届“启航之星”</h3>
+            <p data-zh="入选北京大学医疗集团首届青年人才培育计划“启航之星”，兼具临床业务骨干素质与跨学科医学发展视野。"
+               data-en="Selected into the inaugural cohort of Peking University Healthcare Group's 'Rising Star' talent development program.">
+              入选北京大学医疗集团首届青年人才培育计划“启航之星”，兼具临床业务骨干素质与跨学科医学发展视野。
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide reveal delay-1">
+            <div class="bento-top">
+              <span class="bento-num">04</span>
+              <span class="bento-tag" data-zh="学术组织" data-en="Academic Society">学术组织</span>
+            </div>
+            <h3 data-zh="北京人体损伤修复研究会麻醉与疼痛专业委员会委员" data-en="Anesthesia & Pain Committee, Beijing Society of Injury Repair">北京人体损伤修复研究会麻醉与疼痛专业委员会委员</h3>
+            <p data-zh="积极参与学术专委会交流协作，关注围术期器官保护、疼痛调控及临床转化研究；并依托北京大学健康医疗大数据国家研究院课程体系，探索将真实世界临床数据库与可解释机器学习引入围手术期风险分层。"
+               data-en="Active committee member contributing to interdisciplinary dialogue on perioperative organ protection and pain management, while bridging real-world clinical databases with interpretable machine learning through Peking University's Health Data Science training.">
+              积极参与学术专委会交流协作，关注围术期器官保护、疼痛调控及临床转化研究；并依托北京大学健康医疗大数据国家研究院课程体系，探索将真实世界临床数据库与可解释机器学习引入围手术期风险分层。
+            </p>
+            <div class="bento-tags">
+              <span data-zh="围术期器官保护" data-en="Organ Protection">围术期器官保护</span>
+              <span data-zh="疼痛管理" data-en="Pain Medicine">疼痛管理</span>
+              <span data-zh="临床转化" data-en="Translational Science">临床转化</span>
+              <span data-zh="可解释 AI" data-en="Interpretable AI">可解释 AI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Great-Circle Academic Exchange Map (Beijing <-> St. Louis) -->
+    <section class="section exchange-section" id="global">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">02 / INTERNATIONAL ACADEMIC EXCHANGE</span>
+            <h2 data-zh="跨洋学术访学：北京 ↔ 圣路易斯" data-en="International Fellowship: Beijing ↔ St. Louis">跨洋学术访学：北京 ↔ 圣路易斯</h2>
+          </div>
+          <p class="section-desc"
+             data-zh="连接北京大学医学部/北京大学国际医院与美国圣路易斯华盛顿大学巴恩斯-犹太医院（Barnes-Jewish Hospital），吸收国际前沿围手术期医学与麻醉学理念。"
+             data-en="Bridging Peking University Health Science Center / PKU International Hospital with Barnes-Jewish Hospital at Washington University in St. Louis.">
+            连接北京大学医学部/北京大学国际医院与美国圣路易斯华盛顿大学巴恩斯-犹太医院（Barnes-Jewish Hospital），吸收国际前沿围手术期医学与麻醉学理念。
+          </p>
+        </div>
+
+        <div class="map-card reveal">
+          <div class="map-svg-wrap" role="img" aria-label="Great-circle map connecting Beijing and St. Louis">
+            <svg viewBox="0 0 1000 420" class="exchange-map" id="exchangeMap">
+              <defs>
+                <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#8C1515" />
+                  <stop offset="50%" stop-color="#B5945B" />
+                  <stop offset="100%" stop-color="#1E6091" />
+                </linearGradient>
+                <filter id="glowNode" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="4" result="coloredBlur" />
+                  <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Subtle lat/lon graticule -->
+              <g class="graticule">
+                <line x1="0" y1="84" x2="1000" y2="84" />
+                <line x1="0" y1="168" x2="1000" y2="168" />
+                <line x1="0" y1="252" x2="1000" y2="252" />
+                <line x1="0" y1="336" x2="1000" y2="336" />
+                <line x1="166" y1="0" x2="166" y2="420" />
+                <line x1="333" y1="0" x2="333" y2="420" />
+                <line x1="500" y1="0" x2="500" y2="420" />
+                <line x1="666" y1="0" x2="666" y2="420" />
+                <line x1="833" y1="0" x2="833" y2="420" />
+              </g>
+
+              <!-- Stylized minimalist Pacific-centered continents silhouettes -->
+              <g class="continents">
+                <!-- East Asia / Eurasia (left) -->
+                <path d="M25,110 Q75,85 150,95 Q215,90 265,118 Q305,148 285,195 Q270,228 242,250 Q218,278 192,265 Q172,248 158,285 Q128,295 100,260 Q68,242 40,210 Z" />
+                <!-- Japan / Island arc -->
+                <path d="M308,165 Q324,182 315,212 Q302,214 298,195 Z" />
+                <!-- North America (right) -->
+                <path d="M625,105 Q690,72 790,78 Q885,84 940,128 Q925,175 882,208 Q842,235 805,252 Q768,268 742,298 Q712,285 696,255 Q652,226 628,185 Q608,145 625,105 Z" />
+                <!-- Australia hint (bottom left) -->
+                <path d="M245,328 Q290,320 322,342 Q328,376 292,386 Q252,382 238,358 Z" />
+                <!-- South America hint (bottom right) -->
+                <path d="M815,295 Q865,298 892,340 Q875,388 836,408 Q812,386 806,338 Z" />
+              </g>
+
+              <!-- Great-circle animated arc (Beijing -> North Pacific -> St. Louis) -->
+              <path id="greatArcBg" d="M 248,182 Q 515,40 778,184" fill="none" stroke="url(#arcGrad)" stroke-width="1.6" stroke-opacity="0.28" stroke-dasharray="5 6" />
+              <path id="greatArc" class="arc-animated" d="M 248,182 Q 515,40 778,184" fill="none" stroke="url(#arcGrad)" stroke-width="2.6" />
+
+              <!-- Traveling light pulse -->
+              <circle r="4.5" fill="#B5945B" filter="url(#glowNode)">
+                <animateMotion dur="5.8s" repeatCount="indefinite" path="M 248,182 Q 515,40 778,184" />
+              </circle>
+              <circle r="3.5" fill="#8C1515" opacity="0.85">
+                <animateMotion dur="5.8s" begin="2.9s" repeatCount="indefinite" path="M 778,184 Q 515,40 248,182" />
+              </circle>
+
+              <!-- Distance badge at apex -->
+              <g transform="translate(515, 96)">
+                <rect x="-78" y="-14" width="156" height="28" rx="14" class="map-pill-bg" />
+                <text x="0" y="4" text-anchor="middle" class="map-pill-text">≈ 11,170 km · GREAT CIRCLE</text>
+              </g>
+
+              <!-- Beijing Node -->
+              <g class="map-node" id="nodeBeijing" transform="translate(248, 182)">
+                <circle r="18" class="node-pulse pku" />
+                <circle r="7" fill="#8C1515" stroke="#fff" stroke-width="2" filter="url(#glowNode)" />
+                <text x="-12" y="34" text-anchor="middle" class="node-title">北京 · BEIJING</text>
+                <text x="-12" y="50" text-anchor="middle" class="node-sub">PKUHSC / PKUIH</text>
+              </g>
+
+              <!-- St. Louis Node -->
+              <g class="map-node" id="nodeStl" transform="translate(778, 184)">
+                <circle r="18" class="node-pulse washu" />
+                <circle r="7" fill="#1E6091" stroke="#fff" stroke-width="2" filter="url(#glowNode)" />
+                <text x="6" y="34" text-anchor="middle" class="node-title">圣路易斯 · ST. LOUIS</text>
+                <text x="6" y="50" text-anchor="middle" class="node-sub">Barnes-Jewish Hospital, WashU</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="exchange-panels">
+            <div class="ex-panel active" data-node="beijing">
+              <div class="ex-dot pku"></div>
+              <div>
+                <span class="ex-kicker">HOME INSTITUTION · CHINA</span>
+                <h4 data-zh="北京大学医学部 · 北京大学国际医院" data-en="Peking University Health Science Center · PKU International Hospital">北京大学医学部 · 北京大学国际医院</h4>
+                <p data-zh="麻醉科主治医师、经营助理、北京大学医学部本科教学秘书及博士研究生；立足临床一线与教学科研双平台。"
+                   data-en="Attending Physician in Anesthesiology, Operations Assistant, Undergraduate Teaching Secretary, and Ph.D. Candidate based in Beijing.">
+                  麻醉科主治医师、经营助理、北京大学医学部本科教学秘书及博士研究生；立足临床一线与教学科研双平台。
+                </p>
+              </div>
+            </div>
+            <div class="ex-panel" data-node="stl">
+              <div class="ex-dot washu"></div>
+              <div>
+                <span class="ex-kicker">VISITING FELLOWSHIP · USA</span>
+                <h4 data-zh="圣路易斯华盛顿大学 · 巴恩斯-犹太医院" data-en="Barnes-Jewish Hospital · Washington University in St. Louis">圣路易斯华盛顿大学 · 巴恩斯-犹太医院</h4>
+                <p data-zh="担任访问学者，深入交流北美大型学术医学中心在复杂外科麻醉、围术期风险管理与多学科协作领域的实践规范。"
+                   data-en="Visiting Scholar engaging with one of North America's premier academic medical centers on perioperative care, anesthesia workflows, and clinical excellence.">
+                  担任访问学者，深入交流北美大型学术医学中心在复杂外科麻醉、围术期风险管理与多学科协作领域的实践规范。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Appointments, Education & Honors Timeline -->
+    <section class="section" id="honors">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">03 / APPOINTMENTS, EDUCATION & HONORS</span>
+            <h2 data-zh="教育背景、学术任职与荣誉资质" data-en="Education, Appointments & Honors">教育背景、学术任职与荣誉资质</h2>
+          </div>
+          <p class="section-desc"
+             data-zh="严格依据个人正式履历与医院官方信息梳理，确保每一项任职与资质真实可溯。"
+             data-en="Verified strictly from official academic profile and hospital appointment records.">
+            严格依据个人正式履历与医院官方信息梳理，确保每一项任职与资质真实可溯。
+          </p>
+        </div>
+
+        <div class="credentials-layout">
+          <div class="timeline reveal">
+            <div class="tl-item">
+              <span class="tl-tag" data-zh="学位教育" data-en="Degree">学位教育</span>
+              <h3 data-zh="北京大学医学部 · 博士在读（医学硕士）" data-en="Ph.D. Candidate, Peking University Health Science Center (M.Med.)">北京大学医学部 · 博士在读（医学硕士）</h3>
+              <p data-zh="获医学硕士学位，现于北京大学医学部攻读博士学位，持续深化临床麻醉学与健康医疗大数据交叉研究。"
+                 data-en="Master of Medicine degree holder; currently pursuing doctoral training at Peking University Health Science Center.">
+                获医学硕士学位，现于北京大学医学部攻读博士学位，持续深化临床麻醉学与健康医疗大数据交叉研究。
+              </p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-tag" data-zh="临床任职" data-en="Clinical">临床任职</span>
+              <h3 data-zh="北京大学国际医院麻醉科 · 主治医师" data-en="Attending Physician, Dept. of Anesthesiology, PKU International Hospital">北京大学国际医院麻醉科 · 主治医师</h3>
+              <p data-zh="负责各类外科手术临床麻醉与围手术期综合管理，胜任心脏麻醉及疑难重症手术麻醉管理工作。"
+                 data-en="Clinical anesthesia and comprehensive perioperative management across complex surgical cases, including cardiac and high-acuity procedures.">
+                负责各类外科手术临床麻醉与围手术期综合管理，胜任心脏麻醉及疑难重症手术麻醉管理工作。
+              </p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-tag" data-zh="管理与教学" data-en="Administration">管理与教学</span>
+              <h3 data-zh="经营助理 · 北京大学医学部本科教学秘书" data-en="Operations Assistant · Undergraduate Teaching Secretary, PKUHSC">经营助理 · 北京大学医学部本科教学秘书</h3>
+              <p data-zh="统筹本科临床麻醉教学协调与科室经营运行支持，促进医教研协同高质量发展。"
+                 data-en="Coordinating undergraduate clinical anesthesia education and supporting departmental operational governance.">
+                统筹本科临床麻醉教学协调与科室经营运行支持，促进医教研协同高质量发展。
+              </p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-tag" data-zh="国际交流" data-en="Fellowship">国际交流</span>
+              <h3 data-zh="美国圣路易斯华盛顿大学巴恩斯-犹太医院 · 访问学者" data-en="Visiting Scholar, Barnes-Jewish Hospital, WashU in St. Louis">美国圣路易斯华盛顿大学巴恩斯-犹太医院 · 访问学者</h3>
+              <p data-zh="于北美顶尖医学中心开展麻醉与围手术期医学访学交流。"
+                 data-en="Completed visiting scholar exchange in anesthesiology and perioperative medicine at Washington University in St. Louis.">
+                于北美顶尖医学中心开展麻醉与围手术期医学访学交流。
+              </p>
+            </div>
+          </div>
+
+          <aside class="honors-card reveal delay-1">
+            <span class="honors-kicker">VERIFIED HONORS & SOCIETIES</span>
+            <h3 data-zh="代表性荣誉与学术兼职" data-en="Honors & Committee Service">代表性荣誉与学术兼职</h3>
+
+            <div class="honor-item">
+              <div class="honor-icon">★</div>
+              <div>
+                <strong data-zh="北大医疗集团首届人才计划“启航之星”" data-en="Inaugural 'Rising Star' Talent Program Fellow">北大医疗集团首届人才计划“启航之星”</strong>
+                <span data-zh="北大医疗集团青年骨干人才荣誉" data-en="Peking University Healthcare Group">北大医疗集团青年骨干人才荣誉</span>
+              </div>
+            </div>
+
+            <div class="honor-item">
+              <div class="honor-icon">◆</div>
+              <div>
+                <strong data-zh="麻醉与疼痛专业委员会委员" data-en="Member, Anesthesia & Pain Committee">麻醉与疼痛专业委员会委员</strong>
+                <span data-zh="北京人体损伤修复研究会" data-en="Beijing Society of Injury Repair">北京人体损伤修复研究会</span>
+              </div>
+            </div>
+
+            <div class="honor-item">
+              <div class="honor-icon">◈</div>
+              <div>
+                <strong data-zh="北京大学健康医疗大数据课程实践" data-en="PKU Health Data Science Coursework">北京大学健康医疗大数据课程实践</strong>
+                <span data-zh="VitalDB 真实世界围术期 ICU 风险预测建模与可视化" data-en="Real-world VitalDB perioperative ICU prediction project">VitalDB 真实世界围术期 ICU 风险预测建模与可视化</span>
+              </div>
+            </div>
+
+            <div class="verify-box">
+              <span class="verify-dot"></span>
+              <span data-zh="信息声明：本页严格依据个人课程汇报材料与北京大学国际医院公开介绍整理，不含任何未经核实的论文、电话或私人邮箱。"
+                    data-en="Integrity note: Compiled strictly from verified presentation materials and official hospital profiles without fabricated citations or contact details.">
+                信息声明：本页严格依据个人课程汇报材料与北京大学国际医院公开介绍整理，不含任何未经核实的论文、电话或私人邮箱。
+              </span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Health Data Science Project Showcase (Bridge to Website #2) -->
+    <section class="section research-section" id="research">
+      <div class="container">
+        <div class="research-showcase reveal">
+          <div class="rs-left">
+            <span class="rs-badge">FEATURED RESEARCH · PART II CAPSTONE</span>
+            <h2 data-zh="PeriOP-ICU：基于 VitalDB 的围手术期术后 ICU 转入风险预测平台"
+                data-en="PeriOP-ICU: Perioperative ICU Admission Risk Prediction on VitalDB">
+              PeriOP-ICU：基于 VitalDB 的围手术期术后 ICU 转入风险预测平台
+            </h2>
+            <p data-zh="围绕临床麻醉与重症监护资源精准配置的现实痛点，联合整合 VitalDB 公开临床手术主表与 928,448 条检验关系表（严格限定术前及术中时间窗，杜绝未来信息泄漏）。在患者完全隔离（StratifiedGroupKFold by subjectid）的独立测试集上，系统对比 7 类机器学习模型，完成 DeLong 检验、校准曲线、DCA 决策曲线、限制性立方样条（RCS）及 TreeSHAP 个体化归因，并开发上线支持实时推断的床旁风险计算器。"
+               data-en="Integrating VitalDB surgical cases with 928,448 relational laboratory records under strict temporal anti-leakage windows. Evaluated 7 ML families under patient-disjoint StratifiedGroupKFold splits with DeLong testing, calibration, DCA, Restricted Cubic Splines, TreeSHAP explanations, and a live client-side bedside calculator.">
+              围绕临床麻醉与重症监护资源精准配置的现实痛点，联合整合 VitalDB 公开临床手术主表与 928,448 条检验关系表（严格限定术前及术中时间窗，杜绝未来信息泄漏）。在患者完全隔离（StratifiedGroupKFold by subjectid）的独立测试集上，系统对比 7 类机器学习模型，完成 DeLong 检验、校准曲线、DCA 决策曲线、限制性立方样条（RCS）及 TreeSHAP 个体化归因，并开发上线支持实时推断的床旁风险计算器。
+            </p>
+            <div class="rs-actions">
+              <a href="https://markmamed.github.io/periop-icu-predictor/" target="_blank" rel="noopener" class="btn-primary btn-light">
+                <span data-zh="进入交互式研究与计算器网站" data-en="Open Interactive Dashboard & Calculator">进入交互式研究与计算器网站</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <span class="rs-meta-note" data-zh="纯真实数据驱动 · 含 6 大交互模块 · ECharts + Live LR" data-en="100% Real Data · 6 Interactive Modules · Live Calculator">
+                纯真实数据驱动 · 含 6 大交互模块 · ECharts + Live LR
+              </span>
+            </div>
+          </div>
+
+          <div class="rs-metrics">
+            <div class="rs-kpi">
+              <span class="kpi-num" id="kpiCohort">6,317</span>
+              <span class="kpi-lbl" data-zh="纳入成人手术例数" data-en="Adult Surgical Cohort">纳入成人手术例数</span>
+            </div>
+            <div class="rs-kpi">
+              <span class="kpi-num">928,448</span>
+              <span class="kpi-lbl" data-zh="关联检验记录总数" data-en="Relational Lab Rows">关联检验记录总数</span>
+            </div>
+            <div class="rs-kpi">
+              <span class="kpi-num" id="kpiAuroc">0.9466</span>
+              <span class="kpi-lbl" data-zh="独立测试集最优 AUROC" data-en="Best Held-Out AUROC">独立测试集最优 AUROC</span>
+            </div>
+            <div class="rs-kpi">
+              <span class="kpi-num" id="kpiDelta">+0.0541</span>
+              <span class="kpi-lbl" data-zh="全围术期 vs 仅术前增益" data-en="Full vs Preop ΔAUROC">全围术期 vs 仅术前增益</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong data-zh="王博 (Bo Wang, M.D.)" data-en="Bo Wang, M.D.">王博 (Bo Wang, M.D.)</strong>
+        <p data-zh="北京大学医学部博士在读 · 北京大学国际医院麻醉科主治医师" data-en="Ph.D. Candidate, PKUHSC · Attending Anesthesiologist, Peking University International Hospital">
+          北京大学医学部博士在读 · 北京大学国际医院麻醉科主治医师
+        </p>
+      </div>
+      <div class="footer-right">
+        <a href="#top" data-zh="返回顶部 ↑" data-en="Back to Top ↑">返回顶部 ↑</a>
+        <a href="https://markmamed.github.io/periop-icu-predictor/" target="_blank" rel="noopener" data-zh="PeriOP-ICU 展示平台 ↗" data-en="PeriOP-ICU Platform ↗">PeriOP-ICU 展示平台 ↗</a>
+        <span class="copyright">© 2026 Bo Wang · Peking University Health Data Science Coursework</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
